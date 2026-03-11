@@ -24,7 +24,7 @@
     "ably": "^2.14.0",
     "file-saver": "^2.0.5",
     "framer-motion": "^12.23.12",
-    "next": "^15.5.7",
+    "next": "15.5.9",
     "papaparse": "^5.5.3",
     "posthog-js": "^1.276.0",
     "react": "^19.2.1",
